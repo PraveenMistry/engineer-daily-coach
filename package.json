@@ -12,6 +12,9 @@
     "type": "git",
     "url": "git@github.com:PraveenMistry/engineer-daily-coach.git"
   },
+  "publishConfig":{
+     "registry": "https://npm.pkg.github.com"
+  },
   "keywords": ["AI", "Telegram", "Gemeni", "OpenAI", "Groq", "Tech", "Coach"],
   "author": "",
   "license": "ISC",
