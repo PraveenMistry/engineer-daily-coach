@@ -1,6 +1,6 @@
-# Lead Engineer Daily Coach (LEDC)
+# Engineer Daily Coach (EDC)
 
-LEDC is a personalized daily learning platform delivered via Telegram, designed for senior engineering leads (10+ years experience) preparing for top-tier tech interviews (Amazon, Uber, Flipkart, etc.).
+EDC is a personalized daily learning platform delivered via Telegram, designed for engineering, preparing for top-tier tech interviews (Amazon, Uber, Flipkart, etc.).
 
 ## 🚀 Features
 
@@ -79,28 +79,28 @@ src/
 
 ## 📦 NPM Package Usage
 
-You can also use LEDC as a dependency in your own project:
+You can also use EDC as a dependency in your own project:
 
 1. **Install the package**:
    ```bash
-   npm install lead-engineer-daily-coach
+   npm install engineer-daily-coach
    ```
 
 2. **Initialize in your code**:
    Ensure you have the required environment variables (see `.env.example`) set in your process environment.
 
    ```javascript
-   const ledc = require('lead-engineer-daily-coach');
+   const edc = require('engineer-daily-coach');
 
    async function startMyBot() {
      try {
        // Starts the scheduler, bot, and health server
-       await ledc.start({
+       await edc.start({
          port: 3000 // optional health check port
        });
-       console.log("LEDC Service Started!");
+       console.log("EDC Service Started!");
      } catch (err) {
-       console.error("Failed to start LEDC:", err);
+       console.error("Failed to start EDC:", err);
      }
    }
 

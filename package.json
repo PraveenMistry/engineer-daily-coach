@@ -1,14 +1,18 @@
 {
-  "name": "lead-engineer-daily-coach",
-  "version": "1.0.0",
-  "description": "A personalized daily learning coach for Engineering Leads delivered via Telegram.",
+  "name": "engineer-daily-coach",
+  "version": "1.0.2",
+  "description": "A personalized daily learning coach for Engineering Leads delivered via Telegram, Using AI",
   "main": "src/index.js",
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
     "test": "jest"
   },
-  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:PraveenMistry/engineer-daily-coach.git"
+  },
+  "keywords": ["AI", "Telegram", "Gemeni", "OpenAI", "Groq", "Tech", "Coach"],
   "author": "",
   "license": "ISC",
   "type": "commonjs",

@@ -5,9 +5,9 @@ const logger = require('./shared/logger');
 const app = require('./app');
 
 /**
- * Lead Engineer Daily Coach (LEDC) Core Class
+ * Lead Engineer Daily Coach (EDC) Core Class
  */
-class LEDC {
+class EDC {
   /**
    * Initialize and start the coach
    * @param {Object} options - Configuration overrides (optional)
@@ -27,8 +27,8 @@ class LEDC {
       logger.info(`🌐 Health server active on port ${port}`);
     });
 
-    logger.info('✅ LEDC is now running as a background service.');
+    logger.info('✅ EDC is now running as a background service.');
   }
 }
 
-module.exports = new LEDC();
+module.exports = new EDC();

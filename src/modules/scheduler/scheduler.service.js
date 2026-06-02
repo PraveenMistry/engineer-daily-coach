@@ -10,7 +10,7 @@ const telegramService = require('../telegram/telegram.service');
 class SchedulerService {
   init() {
     // Schedule for 18:00 (6:00 PM) IST
-    cron.schedule('52 20 * * *', async () => {
+    cron.schedule('00 18 * * *', async () => {
       logger.info('🕒 Running Daily Lesson Delivery Job...');
       await this.runDailyTask();
     }, {
